@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29",
- "total": 110,
+ "updated": "2026-11-30",
+ "total": 113,
  "countries": [
   {
    "cc": "US",
    "name": "United States",
-   "n": 63
+   "n": 66
   },
   {
    "cc": "HK",
@@ -26,6 +26,11 @@
    "cc": "SC",
    "name": "Seychelles",
    "n": 4
+  },
+  {
+   "cc": "SG",
+   "name": "Singapore",
+   "n": 3
   },
   {
    "cc": "TW",
@@ -55,11 +60,6 @@
   {
    "cc": "ID",
    "name": "Indonesia",
-   "n": 2
-  },
-  {
-   "cc": "SG",
-   "name": "Singapore",
    "n": 2
   },
   {
