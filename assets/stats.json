@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "total": 114,
+ "updated": "2026-12-07",
+ "total": 115,
  "countries": [
   {
    "cc": "US",
@@ -10,7 +10,7 @@
   {
    "cc": "HK",
    "name": "Hong Kong",
-   "n": 31
+   "n": 32
   },
   {
    "cc": "JP",
