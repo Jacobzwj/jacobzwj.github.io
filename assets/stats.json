@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "total": 115,
+ "updated": "2026-12-09",
+ "total": 116,
  "countries": [
   {
    "cc": "US",
@@ -85,6 +85,11 @@
   {
    "cc": "KR",
    "name": "South Korea",
+   "n": 1
+  },
+  {
+   "cc": "TR",
+   "name": "Turkey",
    "n": 1
   },
   {
