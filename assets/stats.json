@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "total": 119,
+ "updated": "2026-12-20",
+ "total": 120,
  "countries": [
   {
    "cc": "US",
@@ -18,6 +18,11 @@
    "n": 5
   },
   {
+   "cc": "SG",
+   "name": "Singapore",
+   "n": 5
+  },
+  {
    "cc": "NL",
    "name": "Netherlands",
    "n": 4
@@ -31,11 +36,6 @@
    "cc": "TW",
    "name": "Taiwan",
    "n": 4
-  },
-  {
-   "cc": "SG",
-   "name": "Singapore",
-   "n": 3
   },
   {
    "cc": "BR",
