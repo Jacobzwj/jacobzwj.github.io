@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "total": 120,
+ "total": 121,
  "countries": [
   {
    "cc": "US",
@@ -13,13 +13,13 @@
    "n": 35
   },
   {
-   "cc": "JP",
-   "name": "Japan",
-   "n": 5
-  },
-  {
    "cc": "SG",
    "name": "Singapore",
+   "n": 6
+  },
+  {
+   "cc": "JP",
+   "name": "Japan",
    "n": 5
   },
   {
